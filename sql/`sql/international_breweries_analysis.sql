@@ -407,3 +407,8 @@ SELECT
     SUM(cost) AS sales_value,
     ROUND(100.0 * SUM(profit) / SUM(cost), 2) AS profit_margin_pct
 FROM
+"ib_project".international_breweries
+GROUP BY
+countries
+ORDER BY
+profit_margin_pct DESC;
